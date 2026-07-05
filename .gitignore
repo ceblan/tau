@@ -14,3 +14,4 @@ wheels/
 website/node_modules/
 website/dist/
 website/.astro/
+/.pi/
